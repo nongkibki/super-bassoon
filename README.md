@@ -1,0 +1,2 @@
+- This branch was previously used for uploading FullOTA packages directly to releases.
+- It is currently archived and kept for reference purposes.
